@@ -1,2 +1,2 @@
 # Python-Calculator
-phtondan yaptığım bas
+phtondan yaptığım basit,terminalde çalışan hesap makinesi.
